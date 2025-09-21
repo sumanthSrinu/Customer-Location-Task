@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "976528021877",
+    "project_id": "provider-app-eab54",
+    "storage_bucket": "provider-app-eab54.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:976528021877:android:71b6ddaaf051e48b265b3c",
+        "android_client_info": {
+          "package_name": "com.customerapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFuWzLFqPjmA8ne-fWjDwsyNvDNq-ePyM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:976528021877:android:5b7fb3b8f92fed49265b3c",
+        "android_client_info": {
+          "package_name": "com.providerapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFuWzLFqPjmA8ne-fWjDwsyNvDNq-ePyM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
